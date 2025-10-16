@@ -5,10 +5,11 @@ using UnityEngine;
 public class BoardManager : MonoBehaviour
 {
     public int[,] board = new int[3, 3];
+    private GameManager gameManager;
     // Start is called before the first frame update
     void Start()
     {
-        
+        gameManager = FindObjectOfType<GameManager>();
     }
 
     // Update is called once per frame
@@ -16,17 +17,33 @@ public class BoardManager : MonoBehaviour
     {
 
     }
-    
-    public void CheckIfIsEmpty(int column, int row)
+
+    public bool CheckIfIsEmpty(int column, int row)
     {
         if (board[column, row] == 0)
         {
-            Debug.Log("Cell is empty at (" + column + ", " + row + ")");
-            board[column, row] = 1; // Mark the cell as occupied
+            return true;
         }
         else
         {
-            Debug.Log("Cell is occupied at (" + column + ", " + row + ")");
+            return false;
         }
     }
+
+    public void PutDiceInBoard(int column, int row)
+    {
+        if (CheckIfIsEmpty(column, row))
+        {
+            board[column, row] = gameManager.diceValue;
+            
+        }
+        else
+        {
+            Debug.Log("Cell is not empty");
+        }
+
+    }
+    
+    
+
 }

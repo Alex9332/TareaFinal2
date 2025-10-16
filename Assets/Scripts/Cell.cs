@@ -6,12 +6,13 @@ public class Cell : MonoBehaviour
 {
     public int column;
     public int row;
-
     private BoardManager boardManager;
+    private GameManager gameManager;
     // Start is called before the first frame update
     void Start()
     {
         boardManager = FindObjectOfType<BoardManager>();
+        gameManager = FindObjectOfType<GameManager>();
     }
 
     // Update is called once per frame
@@ -22,6 +23,7 @@ public class Cell : MonoBehaviour
     
     private void OnMouseDown()
     {
-        boardManager.CheckIfIsEmpty(column, row);
+        boardManager.PutDiceInBoard(column, row);
+        gameManager.PutDiceInBoard(transform);
     }
 }
