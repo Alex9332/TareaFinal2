@@ -5,11 +5,18 @@ using UnityEngine;
 public class BoardManager : MonoBehaviour
 {
     public int[,] board = new int[3, 3];
+
     private GameManager gameManager;
+    private CanvasManager canvasManager;
+
+    private int pointsFirstColumn;
+    private int pointsSecondColumn;
+    private int pointsThirdColumn;
     // Start is called before the first frame update
     void Start()
     {
         gameManager = FindObjectOfType<GameManager>();
+        canvasManager = FindObjectOfType<CanvasManager>();
     }
 
     // Update is called once per frame
@@ -35,13 +42,33 @@ public class BoardManager : MonoBehaviour
         if (CheckIfIsEmpty(column, row))
         {
             board[column, row] = gameManager.diceValue;
+            PointsColumn();
             
         }
         else
         {
-            Debug.Log("Cell is not empty");
+            Debug.Log("Error");
         }
+        
 
+    }
+
+    private void PointsColumn()
+    {
+       
+       for (int j = 0; j < 3; j++)
+       {
+            pointsFirstColumn = pointsFirstColumn + board[0, j];
+            pointsSecondColumn = pointsSecondColumn + board[1, j];
+            pointsThirdColumn = pointsThirdColumn + board[2, j];
+       }
+
+        canvasManager.UpdateTextPoints(pointsFirstColumn, pointsSecondColumn, pointsThirdColumn);
+
+        pointsFirstColumn = 0;
+        pointsSecondColumn = 0;
+        pointsThirdColumn = 0;
+        
     }
     
     

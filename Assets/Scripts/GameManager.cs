@@ -18,6 +18,7 @@ public class GameManager : MonoBehaviour
     {
         // Cogemos el SpriteRenderer del preview
         previewDiceSprite = previewDiceObject.GetComponent<SpriteRenderer>();
+        RollDice();
     }
 
     public void RollDice()
@@ -27,8 +28,6 @@ public class GameManager : MonoBehaviour
 
         // Actualizamos la cara del dado visible
         previewDiceSprite.sprite = diceSpritesArray[diceValue - 1];
-
-        Debug.Log("Dado lanzado: " + diceValue);
     }
 
     public void PutDiceInBoard(Transform cellTransform)
