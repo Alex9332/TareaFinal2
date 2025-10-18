@@ -23,7 +23,7 @@ public class Cell : MonoBehaviour
     
     private void OnMouseDown()
     {
-        boardManager.PutDiceInBoard(column, row);
-        gameManager.PutDiceInBoard(transform);
+        boardManager.PutDiceInBoard(column, row,transform);
+        
     }
 }

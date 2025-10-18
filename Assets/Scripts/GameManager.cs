@@ -18,7 +18,6 @@ public class GameManager : MonoBehaviour
     {
         // Cogemos el SpriteRenderer del preview
         previewDiceSprite = previewDiceObject.GetComponent<SpriteRenderer>();
-        RollDice();
     }
 
     public void RollDice()
@@ -26,12 +25,14 @@ public class GameManager : MonoBehaviour
         // Sacamos número del 1 al 6
         diceValue = Random.Range(1, 7);
 
-        // Actualizamos la cara del dado visible
+        // Actualizamos la cara del dado preview
         previewDiceSprite.sprite = diceSpritesArray[diceValue - 1];
+
     }
 
     public void PutDiceInBoard(Transform cellTransform)
     {
+        
         // Creamos una nueva instancia del prefab
         GameObject newDice = Instantiate(diceObject, cellTransform.position, Quaternion.identity);
 

@@ -37,12 +37,13 @@ public class BoardManager : MonoBehaviour
         }
     }
 
-    public void PutDiceInBoard(int column, int row)
+    public void PutDiceInBoard(int column, int row,Transform cellTransform)
     {
         if (CheckIfIsEmpty(column, row))
         {
             board[column, row] = gameManager.diceValue;
-            PointsColumn();
+            gameManager.PutDiceInBoard(cellTransform);
+            UpdatePoints();
             
         }
         else
@@ -53,22 +54,52 @@ public class BoardManager : MonoBehaviour
 
     }
 
-    private void PointsColumn()
+    private int PointsColumn(int column)
     {
-       
-       for (int j = 0; j < 3; j++)
-       {
-            pointsFirstColumn = pointsFirstColumn + board[0, j];
-            pointsSecondColumn = pointsSecondColumn + board[1, j];
-            pointsThirdColumn = pointsThirdColumn + board[2, j];
-       }
+        //Lista de 1-6 para contar cada cara del dado
+        int[] conteo = new int[7];
+
+        //Recorremos la columna
+        for (int row = 0; row < 3; row++)
+        {
+            //Cogemos el valor de la celda
+            int diceValue = board[column, row];
+            if (diceValue != 0)
+            {
+                //si no es 0, aumentamos el contador de esa cara del dado
+                conteo[diceValue]++;
+            }
+        }
+
+        //Calculamos los puntos de la columna
+        int points = 0;
+
+        for (int valor = 0; valor <= 6; valor++)
+        {
+            int cantidad = conteo[valor];
+            int pointsForValue = 0;
+            if (cantidad > 0)
+            {
+                for (int j = 0; j < cantidad; j++)
+                {
+
+                    pointsForValue = (valor * cantidad) * cantidad;
+                }
+                points += pointsForValue;
+
+            }
+        }
+
+        return points;
+    }
+    
+    private void UpdatePoints()
+    {
+        pointsFirstColumn = PointsColumn(0);
+        pointsSecondColumn = PointsColumn(1);
+        pointsThirdColumn = PointsColumn(2);
 
         canvasManager.UpdateTextPoints(pointsFirstColumn, pointsSecondColumn, pointsThirdColumn);
-
-        pointsFirstColumn = 0;
-        pointsSecondColumn = 0;
-        pointsThirdColumn = 0;
-        
     }
     
     
