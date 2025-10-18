@@ -10,6 +10,8 @@ public class GameManager : MonoBehaviour
     public Sprite[] diceSpritesArray;
     public GameObject diceObject;
     public GameObject previewDiceObject;
+    public BoardManager boardManagerPlayer;
+    public BoardManager boardManagerEnemy;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -31,16 +33,19 @@ public class GameManager : MonoBehaviour
 
     }
 
-    public void PutDiceInBoard(Transform cellTransform)
+    public void PutDiceInBoardPrefab(Transform cellTransform)
     {
-        
+
         // Creamos una nueva instancia del prefab
         GameObject newDice = Instantiate(diceObject, cellTransform.position, Quaternion.identity);
 
         // Asignamos la cara del dado que salió
         SpriteRenderer newDiceSprite = newDice.GetComponent<SpriteRenderer>();
         newDiceSprite.sprite = diceSpritesArray[diceValue - 1];
+        
     }
+    
+    
 
 
 

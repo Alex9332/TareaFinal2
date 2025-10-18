@@ -12,6 +12,9 @@ public class BoardManager : MonoBehaviour
     private int pointsFirstColumn;
     private int pointsSecondColumn;
     private int pointsThirdColumn;
+    public BoardManager enemyBoardManager;
+
+
     // Start is called before the first frame update
     void Start()
     {
@@ -42,8 +45,9 @@ public class BoardManager : MonoBehaviour
         if (CheckIfIsEmpty(column, row))
         {
             board[column, row] = gameManager.diceValue;
-            gameManager.PutDiceInBoard(cellTransform);
-            UpdatePoints();
+            gameManager.PutDiceInBoardPrefab(cellTransform);
+            AttackEnemyColumn(column);
+            UpdatePoints();  
             gameManager.RollDice();
             
         }
@@ -51,8 +55,6 @@ public class BoardManager : MonoBehaviour
         {
             Debug.Log("Error");
         }
-        
-
     }
 
     private int PointsColumn(int column)
@@ -93,8 +95,8 @@ public class BoardManager : MonoBehaviour
 
         return points;
     }
-    
-    private void UpdatePoints()
+
+    public void UpdatePoints()
     {
         pointsFirstColumn = PointsColumn(0);
         pointsSecondColumn = PointsColumn(1);
@@ -102,6 +104,25 @@ public class BoardManager : MonoBehaviour
 
         canvasManager.UpdateTextPoints(pointsFirstColumn, pointsSecondColumn, pointsThirdColumn);
     }
+    
+    // Dentro de BoardManager
+    public void AttackEnemyColumn(int column)
+    {
+        int myValue =  gameManager.diceValue;
+        for (int row = 0; row < 3; row++)
+        {  
+            int enemyValue = enemyBoardManager.board[column, row];
+
+            if(myValue != 0 && myValue == enemyValue)
+            {
+                enemyBoardManager.board[column, row] = 0;
+            }
+        }
+
+        UpdatePoints();
+        enemyBoardManager.UpdatePoints();
+    }
+
     
     
 
