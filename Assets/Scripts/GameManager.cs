@@ -18,6 +18,7 @@ public class GameManager : MonoBehaviour
     {
         // Cogemos el SpriteRenderer del preview
         previewDiceSprite = previewDiceObject.GetComponent<SpriteRenderer>();
+        RollDice();
     }
 
     public void RollDice()

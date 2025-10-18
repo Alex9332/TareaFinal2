@@ -11,8 +11,8 @@ public class Cell : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        boardManager = FindObjectOfType<BoardManager>();
-        gameManager = FindObjectOfType<GameManager>();
+        boardManager = GetComponentInParent<BoardManager>();
+        gameManager = GetComponentInParent<GameManager>();
     }
 
     // Update is called once per frame

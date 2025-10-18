@@ -7,7 +7,7 @@ public class BoardManager : MonoBehaviour
     public int[,] board = new int[3, 3];
 
     private GameManager gameManager;
-    private CanvasManager canvasManager;
+    public CanvasManager canvasManager;
 
     private int pointsFirstColumn;
     private int pointsSecondColumn;
@@ -16,7 +16,7 @@ public class BoardManager : MonoBehaviour
     void Start()
     {
         gameManager = FindObjectOfType<GameManager>();
-        canvasManager = FindObjectOfType<CanvasManager>();
+       
     }
 
     // Update is called once per frame
@@ -44,6 +44,7 @@ public class BoardManager : MonoBehaviour
             board[column, row] = gameManager.diceValue;
             gameManager.PutDiceInBoard(cellTransform);
             UpdatePoints();
+            gameManager.RollDice();
             
         }
         else
