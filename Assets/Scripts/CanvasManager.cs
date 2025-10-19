@@ -8,6 +8,7 @@ public class CanvasManager : MonoBehaviour
     public TextMeshProUGUI pointsText1;
     public TextMeshProUGUI pointsText2;
     public TextMeshProUGUI pointsText3;
+    public TextMeshProUGUI totalPointsText;
     // Start is called before the first frame update
     void Start()
     {
@@ -20,10 +21,11 @@ public class CanvasManager : MonoBehaviour
         
     }
 
-    public void UpdateTextPoints(int points1,int points2, int points3)
+    public void UpdateTextPoints(int points1,int points2, int points3,int totalPoints)
     {
         pointsText1.text = points1.ToString();
         pointsText2.text = points2.ToString();
         pointsText3.text = points3.ToString();
+        totalPointsText.text = totalPoints.ToString();
     }
 }

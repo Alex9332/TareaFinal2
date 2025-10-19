@@ -5,6 +5,7 @@ using UnityEngine;
 public class BoardManager : MonoBehaviour
 {
     public int[,] board = new int[3, 3];
+    public GameObject[,] diceObjects = new GameObject[3, 3];
 
     private GameManager gameManager;
     public CanvasManager canvasManager;
@@ -12,7 +13,10 @@ public class BoardManager : MonoBehaviour
     private int pointsFirstColumn;
     private int pointsSecondColumn;
     private int pointsThirdColumn;
+    public int totalPoints;
+
     public BoardManager enemyBoardManager;
+    public bool turnPlayer;
 
 
     // Start is called before the first frame update
@@ -42,10 +46,16 @@ public class BoardManager : MonoBehaviour
 
     public void PutDiceInBoard(int column, int row,Transform cellTransform)
     {
+        if (turnPlayer != gameManager.turnPlayer)
+        {
+            Debug.Log("No es tu turno");
+            return;
+        }
+        
         if (CheckIfIsEmpty(column, row))
         {
             board[column, row] = gameManager.diceValue;
-            gameManager.PutDiceInBoardPrefab(cellTransform);
+            diceObjects[column, row] = gameManager.PutDiceInBoardPrefab(cellTransform);
             AttackEnemyColumn(column);
             UpdatePoints();  
             gameManager.RollDice();
@@ -101,26 +111,44 @@ public class BoardManager : MonoBehaviour
         pointsFirstColumn = PointsColumn(0);
         pointsSecondColumn = PointsColumn(1);
         pointsThirdColumn = PointsColumn(2);
+        totalPoints = pointsFirstColumn + pointsSecondColumn + pointsThirdColumn;
 
-        canvasManager.UpdateTextPoints(pointsFirstColumn, pointsSecondColumn, pointsThirdColumn);
+        canvasManager.UpdateTextPoints(pointsFirstColumn, pointsSecondColumn, pointsThirdColumn, totalPoints);
     }
-    
-    // Dentro de BoardManager
+
+
     public void AttackEnemyColumn(int column)
     {
-        int myValue =  gameManager.diceValue;
+        int myValue = gameManager.diceValue;
         for (int row = 0; row < 3; row++)
-        {  
+        {
             int enemyValue = enemyBoardManager.board[column, row];
 
-            if(myValue != 0 && myValue == enemyValue)
+            if (myValue != 0 && myValue == enemyValue)
             {
                 enemyBoardManager.board[column, row] = 0;
+                Destroy(enemyBoardManager.diceObjects[column, row]);
+                enemyBoardManager.diceObjects[column, row] = null;
             }
         }
 
         UpdatePoints();
         enemyBoardManager.UpdatePoints();
+    }
+    
+    public bool CheckIfBoardFull()
+    {
+        for (int col = 0; col < 3; col++)
+        {
+            for (int row = 0; row < 3; row++)
+            {
+                if (board[col, row] == 0)
+                {
+                    return false;
+                }
+            }
+        }
+        return true;
     }
 
     

@@ -12,6 +12,7 @@ public class GameManager : MonoBehaviour
     public GameObject previewDiceObject;
     public BoardManager boardManagerPlayer;
     public BoardManager boardManagerEnemy;
+    public bool turnPlayer = true;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -33,20 +34,54 @@ public class GameManager : MonoBehaviour
 
     }
 
-    public void PutDiceInBoardPrefab(Transform cellTransform)
+    public GameObject PutDiceInBoardPrefab(Transform cellTransform)
     {
 
         // Creamos una nueva instancia del prefab
-        GameObject newDice = Instantiate(diceObject, cellTransform.position, Quaternion.identity);
+        GameObject newDice = Instantiate(diceObject, previewDiceObject.transform.position, Quaternion.identity);
+
+        //Movemos el dado a la posición de la celda con forward
+        StartCoroutine(MoveToCell(newDice.transform, cellTransform));
 
         // Asignamos la cara del dado que salió
         SpriteRenderer newDiceSprite = newDice.GetComponent<SpriteRenderer>();
         newDiceSprite.sprite = diceSpritesArray[diceValue - 1];
-        
+
+
+        turnPlayer = !turnPlayer;
+        ChechWin();
+        return newDice;
+
+    }
+
+    public IEnumerator MoveToCell(Transform dice, Transform targetCellTransform)
+    {
+        while (Vector3.Distance(dice.position, targetCellTransform.position) > 0.01f)
+        {
+            dice.position = Vector3.Lerp(dice.position, targetCellTransform.position, 10f * Time.deltaTime);
+            yield return null;
+        }
+        dice.position = targetCellTransform.position; // asegura que quede exacto
+    }
+
+    public void ChechWin()
+    {
+        if (boardManagerEnemy.CheckIfBoardFull() || boardManagerPlayer.CheckIfBoardFull())
+        {
+            if (boardManagerPlayer.totalPoints > boardManagerEnemy.totalPoints)
+            {
+                Debug.Log("Has Ganado");
+            }
+            else if (boardManagerPlayer.totalPoints < boardManagerEnemy.totalPoints)
+            {
+                Debug.Log("Has Perdido");
+            }
+            else
+            {
+                Debug.Log("Empate");
+            }
+        }
+
     }
     
-    
-
-
-
 }
