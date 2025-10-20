@@ -10,12 +10,21 @@ public class GameManager : MonoBehaviour
     public Sprite[] diceSpritesArray;
     public GameObject diceObject;
     public GameObject previewDiceObject;
+
     public BoardManager boardManagerPlayer;
     public BoardManager boardManagerEnemy;
+    public GameObject playerCharacter;
+    public GameObject enemyCharacter;
+    public Camera mainCamera;
+
     public GameObject game;
     public GameObject menuPanel;
     public GameObject gameOverPanel;
     public bool turnPlayer = true;
+
+    private Vector3 originalPos;
+    private Vector3 otherPos;
+    private bool inOriginalPos = true;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -27,11 +36,24 @@ public class GameManager : MonoBehaviour
         menuPanel.SetActive(true);
         gameOverPanel.SetActive(false);
         game.SetActive(false);
+        originalPos = previewDiceObject.transform.localPosition;
+        otherPos = new Vector3(-439.910004f, -264.470001f, 0f);
         RollDice();
     }
 
     public void RollDice()
     {
+        StartCoroutine(diceAnimation());
+        if(inOriginalPos)
+        {
+            previewDiceObject.transform.localPosition = otherPos;
+            inOriginalPos = false;
+        }
+        else
+        {
+            previewDiceObject.transform.localPosition = originalPos;
+            inOriginalPos = true;
+        }
         // Sacamos número del 1 al 6
         diceValue = Random.Range(1, 7);
 
@@ -56,7 +78,7 @@ public class GameManager : MonoBehaviour
         SpriteRenderer newDiceSprite = newDice.GetComponent<SpriteRenderer>();
         newDiceSprite.sprite = diceSpritesArray[diceValue - 1];
 
-        
+
         CheckWin();
         turnPlayer = !turnPlayer;
         return newDice;
@@ -112,6 +134,7 @@ public class GameManager : MonoBehaviour
 
     public void restLife()
     {
+        mainCamera.StartCoroutine(mainCamera.Shake());
         if (boardManagerPlayer.totalPoints > boardManagerEnemy.totalPoints)
         {
             boardManagerEnemy.lifes--;
@@ -131,5 +154,19 @@ public class GameManager : MonoBehaviour
         boardManagerEnemy.cleanBoard();
         RollDice();
     }
+
+    public IEnumerator diceAnimation()
+    {
+        for (int i = 0; i < 10; i++)
+        {
+            previewDiceSprite.sprite = diceSpritesArray[Random.Range(0, 6)];
+            yield return new WaitForSeconds(0.05f);
+        }
+        previewDiceSprite.sprite = diceSpritesArray[diceValue - 1];
+
+    }
+
+
+    
     
 }
