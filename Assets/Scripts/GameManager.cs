@@ -12,6 +12,8 @@ public class GameManager : MonoBehaviour
     public GameObject previewDiceObject;
     public BoardManager boardManagerPlayer;
     public BoardManager boardManagerEnemy;
+    public GameObject game;
+    public GameObject menuPanel;
     public bool turnPlayer = true;
 
     // Start is called before the first frame update
@@ -40,6 +42,9 @@ public class GameManager : MonoBehaviour
         // Creamos una nueva instancia del prefab
         GameObject newDice = Instantiate(diceObject, previewDiceObject.transform.position, Quaternion.identity);
 
+        //cambios escala del dado
+        newDice.transform.localScale = new Vector3(0.9f, 0.9f, 0.7f);
+        
         //Movemos el dado a la posición de la celda con forward
         StartCoroutine(MoveToCell(newDice.transform, cellTransform));
 
@@ -82,6 +87,12 @@ public class GameManager : MonoBehaviour
             }
         }
 
+    }
+
+    public void startGame()
+    {
+        game.SetActive(true);
+        menuPanel.SetActive(false);
     }
     
 }
