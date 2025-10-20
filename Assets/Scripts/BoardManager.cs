@@ -10,10 +10,11 @@ public class BoardManager : MonoBehaviour
     private GameManager gameManager;
     public CanvasManager canvasManager;
 
-    private int pointsFirstColumn;
-    private int pointsSecondColumn;
-    private int pointsThirdColumn;
+    public int pointsFirstColumn;
+    public int pointsSecondColumn;
+    public int pointsThirdColumn;
     public int totalPoints;
+    public int lifes = 3;
 
     public BoardManager enemyBoardManager;
     public bool turnPlayer;
@@ -134,6 +135,29 @@ public class BoardManager : MonoBehaviour
 
         UpdatePoints();
         enemyBoardManager.UpdatePoints();
+    }
+
+    public void cleanBoard()
+    {
+        StopAllCoroutines();
+        for (int col = 0; col < 3; col++)
+        {
+            for (int row = 0; row < 3; row++)
+            {
+                board[col, row] = 0;
+                if (diceObjects[col, row] != null)
+                {
+                    Destroy(diceObjects[col, row]);
+                    diceObjects[col, row] = null;
+                }
+            }
+        }
+        pointsFirstColumn = 0;
+        pointsSecondColumn = 0;
+        pointsThirdColumn = 0;
+        totalPoints = 0;
+        canvasManager.UpdateTextPoints(pointsFirstColumn, pointsSecondColumn, pointsThirdColumn, totalPoints);
+        canvasManager.UpdateLifes(lifes);
     }
     
     public bool CheckIfBoardFull()

@@ -14,6 +14,7 @@ public class GameManager : MonoBehaviour
     public BoardManager boardManagerEnemy;
     public GameObject game;
     public GameObject menuPanel;
+    public GameObject gameOverPanel;
     public bool turnPlayer = true;
 
     // Start is called before the first frame update
@@ -23,6 +24,9 @@ public class GameManager : MonoBehaviour
     {
         // Cogemos el SpriteRenderer del preview
         previewDiceSprite = previewDiceObject.GetComponent<SpriteRenderer>();
+        menuPanel.SetActive(true);
+        gameOverPanel.SetActive(false);
+        game.SetActive(false);
         RollDice();
     }
 
@@ -44,7 +48,7 @@ public class GameManager : MonoBehaviour
 
         //cambios escala del dado
         newDice.transform.localScale = new Vector3(0.9f, 0.9f, 0.7f);
-        
+
         //Movemos el dado a la posición de la celda con forward
         StartCoroutine(MoveToCell(newDice.transform, cellTransform));
 
@@ -52,9 +56,9 @@ public class GameManager : MonoBehaviour
         SpriteRenderer newDiceSprite = newDice.GetComponent<SpriteRenderer>();
         newDiceSprite.sprite = diceSpritesArray[diceValue - 1];
 
-
+        
+        CheckWin();
         turnPlayer = !turnPlayer;
-        ChechWin();
         return newDice;
 
     }
@@ -69,30 +73,63 @@ public class GameManager : MonoBehaviour
         dice.position = targetCellTransform.position; // asegura que quede exacto
     }
 
-    public void ChechWin()
+    public void CheckWin()
     {
         if (boardManagerEnemy.CheckIfBoardFull() || boardManagerPlayer.CheckIfBoardFull())
         {
-            if (boardManagerPlayer.totalPoints > boardManagerEnemy.totalPoints)
+            restLife();
+            if(boardManagerEnemy.lifes > 0 && boardManagerPlayer.lifes > 0)
             {
-                Debug.Log("Has Ganado");
+                Restart();
             }
-            else if (boardManagerPlayer.totalPoints < boardManagerEnemy.totalPoints)
+            if (boardManagerEnemy.lifes == 0)
             {
-                Debug.Log("Has Perdido");
+                Debug.Log("¡Has ganado!");
+                stopGame();
             }
-            else
+            else if (boardManagerPlayer.lifes == 0)
             {
-                Debug.Log("Empate");
+                Debug.Log("¡Has perdido!");
+                stopGame();
             }
+            
+            
         }
 
     }
 
-    public void startGame()
+
+    public void restartGame()
     {
-        game.SetActive(true);
-        menuPanel.SetActive(false);
+        UnityEngine.SceneManagement.SceneManager.LoadScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name);
+    }
+
+    public void stopGame()
+    {
+        gameOverPanel.SetActive(true);
+        game.SetActive(false);
+    }
+
+    public void restLife()
+    {
+        if (boardManagerPlayer.totalPoints > boardManagerEnemy.totalPoints)
+        {
+            boardManagerEnemy.lifes--;
+            Debug.Log("Vida enemigo: " + boardManagerEnemy.lifes);
+        }
+        else if (boardManagerPlayer.totalPoints < boardManagerEnemy.totalPoints)
+        {
+            boardManagerPlayer.lifes--;
+            Debug.Log("Vida jugador: " + boardManagerPlayer.lifes);
+        }
+
+    }
+
+    public void Restart()
+    {
+        boardManagerPlayer.cleanBoard();
+        boardManagerEnemy.cleanBoard();
+        RollDice();
     }
     
 }
