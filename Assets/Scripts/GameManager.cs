@@ -13,7 +13,6 @@ public class GameManager : MonoBehaviour
 
     public BoardManager boardManagerPlayer;
     public BoardManager boardManagerEnemy;
-
     public GameObject playerCharacter;
     public GameObject enemyCharacter;
     public Camera mainCamera;
@@ -26,8 +25,6 @@ public class GameManager : MonoBehaviour
     private Vector3 originalPos;
     private Vector3 otherPos;
     private bool inOriginalPos = true;
-    public bool playerWin = false;
-    public bool enemyWin = false;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -74,14 +71,15 @@ public class GameManager : MonoBehaviour
         //cambios escala del dado
         newDice.transform.localScale = new Vector3(0.9f, 0.9f, 0.7f);
 
+        //Movemos el dado a la posición de la celda con forward
+        StartCoroutine(MoveToCell(newDice.transform, cellTransform));
+
         // Asignamos la cara del dado que salió
         SpriteRenderer newDiceSprite = newDice.GetComponent<SpriteRenderer>();
         newDiceSprite.sprite = diceSpritesArray[diceValue - 1];
 
-        //Movemos el dado a la posición de la celda con forward
-        StartCoroutine(MoveToCell(newDice.transform, cellTransform));
 
-        RollDice();
+        CheckWin();
         turnPlayer = !turnPlayer;
         return newDice;
 
@@ -95,31 +93,25 @@ public class GameManager : MonoBehaviour
             yield return null;
         }
         dice.position = targetCellTransform.position; // asegura que quede exacto
-        StartCoroutine(CheckWin());
     }
 
-    public IEnumerator CheckWin()
+    public void CheckWin()
     {
         if (boardManagerEnemy.CheckIfBoardFull() || boardManagerPlayer.CheckIfBoardFull())
         {
             restLife();
-            boardManagerEnemy.canvasManager.UpdateLifes(boardManagerEnemy.lifes);
-            boardManagerPlayer.canvasManager.UpdateLifes(boardManagerPlayer.lifes);
-            yield return new WaitForSeconds(0.5f);
-            if (boardManagerEnemy.lifes > 0 && boardManagerPlayer.lifes > 0)
+            if(boardManagerEnemy.lifes > 0 && boardManagerPlayer.lifes > 0)
             {
                 Restart();
             }
             if (boardManagerEnemy.lifes == 0)
             {
                 Debug.Log("¡Has ganado!");
-                playerWin = true;
                 stopGame();
             }
             else if (boardManagerPlayer.lifes == 0)
             {
                 Debug.Log("¡Has perdido!");
-                enemyWin = true;
                 stopGame();
             }
             
@@ -160,6 +152,7 @@ public class GameManager : MonoBehaviour
     {
         boardManagerPlayer.cleanBoard();
         boardManagerEnemy.cleanBoard();
+        RollDice();
     }
 
     public IEnumerator diceAnimation()
@@ -172,8 +165,6 @@ public class GameManager : MonoBehaviour
         previewDiceSprite.sprite = diceSpritesArray[diceValue - 1];
 
     }
-
-   
 
 
     

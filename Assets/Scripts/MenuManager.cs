@@ -8,25 +8,17 @@ public class MenuManager : MonoBehaviour
 {
     public GameObject game;
     public GameObject menuPanel;
+    public Sprite[] characterSpritesArray;
     public GameObject playerCharacter;
     public GameObject enemyCharacter;
-    public Sprite[] characterSpritesArray;
     public int indexSpritesPlayer = 0;
     public int indexSpritesEnemy = 0;
     public Image playerImage;
     public Image enemyImage;
-    public Image hearth1;
-    public Image hearth2;
-    public Image hearth3;
     public TextMeshProUGUI playerNameText;
     public TextMeshProUGUI enemyNameText;
     public TMP_InputField nombreTMPInputPlayer;
     public TMP_InputField nombreTMPInputEnemy;
-    public CanvasManager canvasPlayer;
-    public CanvasManager canvasEnemy;
-    public BoardManager boardManagerPlayer;
-    public BoardManager boardManagerEnemy;
-    public int lifes;
     // Start is called before the first frame update
     void Start()
     {
@@ -47,10 +39,6 @@ public class MenuManager : MonoBehaviour
         enemyCharacter.GetComponent<SpriteRenderer>().sprite = characterSpritesArray[indexSpritesEnemy];
         playerNameText.text = nombreTMPInputPlayer.text;
         enemyNameText.text = nombreTMPInputEnemy.text;
-        canvasEnemy.UpdateLifes(lifes);
-        canvasPlayer.UpdateLifes(lifes);
-        boardManagerPlayer.lifes = lifes;
-        boardManagerEnemy.lifes = lifes;
     }
 
     public void moveToLeftEnemyImage()
@@ -94,30 +82,5 @@ public class MenuManager : MonoBehaviour
     {
         enemyImage.sprite = characterSpritesArray[indexSpritesEnemy];
         playerImage.sprite = characterSpritesArray[indexSpritesPlayer];
-    }
-
-    public void showOneHearth()
-    {
-        hearth1.enabled = true;
-        hearth2.enabled = false;
-        hearth3.enabled = false;
-        lifes = 1;
-
-    }
-
-    public void showTwoHearth()
-    {
-        hearth1.enabled = true;
-        hearth2.enabled = true;
-        hearth3.enabled = false;
-        lifes = 2;
-    }
-
-    public void showThreeHearth()
-    {
-        hearth1.enabled = true;
-        hearth2.enabled = true;
-        hearth3.enabled = true;
-        lifes = 3;
     }
 }
