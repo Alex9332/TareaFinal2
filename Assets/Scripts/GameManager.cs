@@ -71,15 +71,12 @@ public class GameManager : MonoBehaviour
         //cambios escala del dado
         newDice.transform.localScale = new Vector3(0.9f, 0.9f, 0.7f);
 
-        //Movemos el dado a la posición de la celda con forward
-        StartCoroutine(MoveToCell(newDice.transform, cellTransform));
-
         // Asignamos la cara del dado que salió
         SpriteRenderer newDiceSprite = newDice.GetComponent<SpriteRenderer>();
         newDiceSprite.sprite = diceSpritesArray[diceValue - 1];
 
-
-        CheckWin();
+        //Movemos el dado a la posición de la celda con forward
+        StartCoroutine(MoveToCell(newDice.transform, cellTransform));
         turnPlayer = !turnPlayer;
         return newDice;
 
@@ -93,6 +90,7 @@ public class GameManager : MonoBehaviour
             yield return null;
         }
         dice.position = targetCellTransform.position; // asegura que quede exacto
+        CheckWin();
     }
 
     public void CheckWin()

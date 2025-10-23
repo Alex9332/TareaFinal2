@@ -56,9 +56,9 @@ public class BoardManager : MonoBehaviour
         if (CheckIfIsEmpty(column, row))
         {
             board[column, row] = gameManager.diceValue;
-            diceObjects[column, row] = gameManager.PutDiceInBoardPrefab(cellTransform);
             AttackEnemyColumn(column);
-            UpdatePoints();  
+            UpdatePoints();
+            diceObjects[column, row] = gameManager.PutDiceInBoardPrefab(cellTransform);
             gameManager.RollDice();
             
         }
