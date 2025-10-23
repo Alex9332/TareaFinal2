@@ -128,7 +128,7 @@ public class BoardManager : MonoBehaviour
             if (myValue != 0 && myValue == enemyValue)
             {
                 enemyBoardManager.board[column, row] = 0;
-                Destroy(enemyBoardManager.diceObjects[column, row]);
+                Destroy(enemyBoardManager.diceObjects[column, row],1f);
                 enemyBoardManager.diceObjects[column, row] = null;
             }
         }
