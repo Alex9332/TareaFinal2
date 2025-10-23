@@ -59,7 +59,6 @@ public class BoardManager : MonoBehaviour
             diceObjects[column, row] = gameManager.PutDiceInBoardPrefab(cellTransform);
             AttackEnemyColumn(column);
             UpdatePoints();  
-            gameManager.RollDice();
             
         }
         else
