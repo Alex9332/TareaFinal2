@@ -8,11 +8,13 @@ public class GameManager : MonoBehaviour
 
     public int diceValue;
     public Sprite[] diceSpritesArray;
+    public Sprite[] diceSpritesDestroyArray;
     public GameObject diceObject;
     public GameObject previewDiceObject;
 
     public BoardManager boardManagerPlayer;
     public BoardManager boardManagerEnemy;
+    public GameOverManager gameOverManager;
     public GameObject playerCharacter;
     public GameObject enemyCharacter;
     public Camera mainCamera;
@@ -25,6 +27,10 @@ public class GameManager : MonoBehaviour
     private Vector3 originalPos;
     private Vector3 otherPos;
     private bool inOriginalPos = true;
+
+    public bool playerWin = false;
+    public TextMeshProUGUI playerName;
+    public TextMeshProUGUI enemyName;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -105,11 +111,19 @@ public class GameManager : MonoBehaviour
             if (boardManagerEnemy.lifes == 0)
             {
                 Debug.Log("¡Has ganado!");
+                playerWin = true;
+                gameOverManager.SetupGameOverScreen(playerWin, playerCharacter.GetComponent<SpriteRenderer>().sprite, enemyCharacter.GetComponent<SpriteRenderer>().sprite, playerName.text, enemyName.text);
+                boardManagerEnemy.cleanBoard();
+                boardManagerPlayer.cleanBoard();
                 stopGame();
             }
             else if (boardManagerPlayer.lifes == 0)
             {
                 Debug.Log("¡Has perdido!");
+                playerWin = false;
+                gameOverManager.SetupGameOverScreen(playerWin, playerCharacter.GetComponent<SpriteRenderer>().sprite, enemyCharacter.GetComponent<SpriteRenderer>().sprite, playerName.text, enemyName.text);
+                boardManagerEnemy.cleanBoard();
+                boardManagerPlayer.cleanBoard();
                 stopGame();
             }
             
@@ -163,6 +177,17 @@ public class GameManager : MonoBehaviour
         previewDiceSprite.sprite = diceSpritesArray[diceValue - 1];
 
     }
+
+    public IEnumerator diceDestroyAnimation(GameObject dice)
+    {
+        SpriteRenderer diceSprite = dice.GetComponent<SpriteRenderer>();
+        for (int i = 0; i < 6; i++)
+        {
+            diceSprite.sprite = diceSpritesDestroyArray[i];
+            yield return new WaitForSeconds(0.1f);
+        }
+    }
+    
 
 
     

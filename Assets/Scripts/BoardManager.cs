@@ -14,7 +14,7 @@ public class BoardManager : MonoBehaviour
     public int pointsSecondColumn;
     public int pointsThirdColumn;
     public int totalPoints;
-    public int lifes = 3;
+    public int lifes = 1;
 
     public BoardManager enemyBoardManager;
     public bool turnPlayer;
@@ -24,7 +24,7 @@ public class BoardManager : MonoBehaviour
     void Start()
     {
         gameManager = FindObjectOfType<GameManager>();
-       
+
     }
 
     // Update is called once per frame
@@ -45,14 +45,14 @@ public class BoardManager : MonoBehaviour
         }
     }
 
-    public void PutDiceInBoard(int column, int row,Transform cellTransform)
+    public void PutDiceInBoard(int column, int row, Transform cellTransform)
     {
         if (turnPlayer != gameManager.turnPlayer)
         {
             Debug.Log("No es tu turno");
             return;
         }
-        
+
         if (CheckIfIsEmpty(column, row))
         {
             board[column, row] = gameManager.diceValue;
@@ -60,7 +60,7 @@ public class BoardManager : MonoBehaviour
             UpdatePoints();
             diceObjects[column, row] = gameManager.PutDiceInBoardPrefab(cellTransform);
             gameManager.RollDice();
-            
+
         }
         else
         {
@@ -128,7 +128,8 @@ public class BoardManager : MonoBehaviour
             if (myValue != 0 && myValue == enemyValue)
             {
                 enemyBoardManager.board[column, row] = 0;
-                Destroy(enemyBoardManager.diceObjects[column, row],1f);
+                StartCoroutine(gameManager.diceDestroyAnimation(enemyBoardManager.diceObjects[column, row]));
+                Destroy(enemyBoardManager.diceObjects[column, row], 0.6f);
                 enemyBoardManager.diceObjects[column, row] = null;
             }
         }
@@ -159,7 +160,7 @@ public class BoardManager : MonoBehaviour
         canvasManager.UpdateTextPoints(pointsFirstColumn, pointsSecondColumn, pointsThirdColumn, totalPoints);
         canvasManager.UpdateLifes(lifes);
     }
-    
+
     public bool CheckIfBoardFull()
     {
         for (int col = 0; col < 3; col++)
@@ -175,7 +176,5 @@ public class BoardManager : MonoBehaviour
         return true;
     }
 
-    
-    
 
 }

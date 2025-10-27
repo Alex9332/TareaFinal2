@@ -1,0 +1,5011 @@
+fileFormatVersion: 2
+guid: 841566515db4ba046aeb705da3f78567
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 470
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b9cae4a5b063114ca75c120e43ff411
+      internalID: -1545040525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_1
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 466
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd2e7d28ef3a1254ebafc0de756a2b7a
+      internalID: -1030155082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_2
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 464
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 550598938e76e9b4c8bef0dde6efb666
+      internalID: -493245893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_3
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 464
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 698d84cb546549349ac8036962fdbf0b
+      internalID: -1318284392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_4
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 465
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b49483a490863e48bceff272589b46c
+      internalID: 1943080192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 465
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc2025df9ec913b4da378381708bf30d
+      internalID: -808730492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_6
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 465
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caf0a75c5825d2a469bc59a90cce1e2d
+      internalID: 1539208215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_7
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 464
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7dda875449d7134eb207bf84899143c
+      internalID: -1176052796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_8
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 465
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c389d3c88c9f8445b33c3889eda5cb6
+      internalID: -1452783368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a395816d934f16c459d5e47c9278f054
+      internalID: -1495654469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 448
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79dcf36416cbd3e4080e7583ccc23a05
+      internalID: 1672215446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 452
+        width: 29
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b54e91b7f1913443aa2e1b5d9d1f0e8
+      internalID: 1597146243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_12
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 450
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe7f28b22e5e4fc4cba2a3d79db378e8
+      internalID: 1319851748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_13
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 446
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ac400bc79b5cca4299808ea576c1996
+      internalID: 520634653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 388
+        width: 31
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5ccf90b5ea99a843b2091a4b616f4e3
+      internalID: -1091078235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_15
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 416
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23844e928872b143b819d502b75849e
+      internalID: 572344633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_16
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64ab3f37e91f2441be8ec8dcdd9389c
+      internalID: -574881571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_17
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 418
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7be72f26f49cab41809b6c609667800
+      internalID: 1465865578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_18
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 418
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7ee61b63dd672840878ba9d40cf5767
+      internalID: -1933202146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 384
+        width: 63
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e53bad6cc048ec43b6c35b613f56b45
+      internalID: 888800873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_20
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 416
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1439e0b470bf976499e56ee7c67d194a
+      internalID: -433325581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_21
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 417
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b6d90c3c9dab7d40b2580d11aa3083c
+      internalID: 1516192516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_22
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 384
+        width: 32
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a6a5f7ec8c593c4095e1831c2fec923
+      internalID: 784131600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_23
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 418
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23a946a38945e0b41b5cf8673e560e2a
+      internalID: -2129029636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_24
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 421
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b4917d1d59a8d4479ae7636e436b702
+      internalID: 1474622978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_25
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 420
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b51e0cff0e25c2441a37e2221ca63c16
+      internalID: 142987115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_26
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 404
+        width: 32
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ac37358051fd540ad429afa81842e9
+      internalID: 259602938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_27
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 418
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f0c0e4373af6db47a136d01d6579a5b
+      internalID: 1129292804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_28
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 418
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6b68368fa173b4b95261eb07a2de15
+      internalID: -858277942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_29
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 419
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6501682fbde2ee849b8928d35cdb4512
+      internalID: -793465763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_30
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 396
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f1ed3bddaffdb1478e90d64dd2521e9
+      internalID: -1639049669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_31
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 399
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16ca7e49c02a9f74ab31bf701a87f178
+      internalID: -1897339190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_32
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 385
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc94cdbc89c8014a95e8c283eb3d8d8
+      internalID: -1842061510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_33
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 386
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e2032cfb2f6094583ace2ed0bad72d
+      internalID: 2009333631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_34
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 385
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7ce0b22e82fd47419cb809273b90a72
+      internalID: -1791905461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_35
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 386
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf3d36e6413d6348893cb55a8d38e4c
+      internalID: 396882492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_36
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 384
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70347a007d6dd244290979ef7a153173
+      internalID: 438722321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_37
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 385
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5ff364229e9b7742b53ddc2817caeb6
+      internalID: 1397272171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_38
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 384
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b56b58221164164b9648ff06e2286f6
+      internalID: 96456638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_39
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 403
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86da2adf3eaece2498e27290302d6763
+      internalID: -41439635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_40
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 400
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5ece59dc1661d64181c8bb6fc1fefcd
+      internalID: -885420046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_41
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 388
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f380336c45d02042b5563801911fe51
+      internalID: 1027128035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_42
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 389
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b452b2b8334ad8640b50f146b8559b5e
+      internalID: -574862521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_43
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 390
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dfe3201c1e1ea14895d080affc3c565
+      internalID: 1732124998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_44
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 385
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a210371dc759f6d44a11fc22a52023aa
+      internalID: -1483258208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_45
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 352
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb0df2c5c800494d8e549b0544c0402
+      internalID: 1904151380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_46
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 352
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c85ad297e34f842818fd4405b88f59
+      internalID: -403446666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_47
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 352
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204a6be137cece2449e34613449e10eb
+      internalID: -1244324215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_48
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 354
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27a03ab1fd96f624285c107a05422ae2
+      internalID: -894047449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_49
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 354
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed9ab8319db8bbe46be21c7b361b4bf9
+      internalID: 1707969026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_50
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 354
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a3e1278f8f06a4db38bc7b0d6f300b
+      internalID: -457021318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_51
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 356
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e2f8d5da62341342977c1e5d779495f
+      internalID: 600064757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_52
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 320
+        width: 64
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32c8ac35db1e920488d6f993df9f6103
+      internalID: -1698161393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_53
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 354
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cad8a7f082b084458cdca6f93898cbc
+      internalID: 724047901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_54
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 342
+        width: 81
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e54d3d2b772435446845c4775311c025
+      internalID: 1561971466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_55
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 334
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a50ca6e9b2d42440a79aeced19f56d2
+      internalID: 1326730044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_56
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 333
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fe8149898e0f4943807ca44482af3e9
+      internalID: -1293739387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_57
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 332
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae26eeab3bdcb4498aca604f5837cd1
+      internalID: 114364767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_58
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 330
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f6a352487fb414280c85c2577f2135
+      internalID: -1792573418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_59
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 325
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f687f5a369d704591c9a83392b9e53
+      internalID: 729573016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_60
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 324
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7b0c2f6be84a5a42a55609ec709c618
+      internalID: -1509775757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_61
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 321
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e8d1bb2554f7e24da82efbf7d831625
+      internalID: -1709034458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_62
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 322
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1acb633d7e5dae49a765de7669a6ae4
+      internalID: -1411081327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_63
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 324
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f1c47ff6c323454788a340b8a289fc1
+      internalID: 530339725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_64
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 328
+        width: 64
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e74f7b7acd10140a29e71b52401555
+      internalID: -1855487176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_65
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 291
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e522f1473f7d2d4ea6f826aa761f74e
+      internalID: 656305546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_66
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 303
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d7962e021c6d6408619fe48bb2fe5f
+      internalID: -490774562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_67
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 307
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93656522a2a6c824d96a93d2688f485e
+      internalID: 1984550400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_68
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 306
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af00c92ed56941a4abb6b763b014a801
+      internalID: -1306054706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_69
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 288
+        width: 67
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 266add88480389d4b835ec76b9dccc93
+      internalID: 2065934098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_70
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 288
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d86e3a62252aad4696da0555d1678bd
+      internalID: 780009273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_71
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 289
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f26f353a78c1acc428d3aba720628946
+      internalID: -320725348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_72
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 290
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3751ea625cd02a46a8557bda1dbf8e2
+      internalID: -505009452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_73
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 291
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ca082f91abf07748b06d3c13c6eb363
+      internalID: 488967759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_74
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 290
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795dec8e1e0f6e5418ced7ea3ba1c9b9
+      internalID: 960026836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_75
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 290
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 136c087f7bde11c49bd49ccc0e98fbd5
+      internalID: 1051972703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_76
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 296
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b3b83e600f8f248bc2761b683f175e
+      internalID: 453071492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_77
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 289
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1994cef71c22784ebaf9c1f42d5f0d8
+      internalID: 487706150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_78
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 290
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbee93fde690fc943a8b360e9c3d498b
+      internalID: -417028581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_79
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 290
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cd272b48784706468bbab45cca75248
+      internalID: -1475387948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_80
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 291
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c15e158552247949be32efa33d12772
+      internalID: -1572657628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_81
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 291
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a5ad583984033a47b552803dd8e8a8b
+      internalID: -81901222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_82
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 299
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8b60a5633486444ca896b363db8138e
+      internalID: 164174042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_83
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e5fd6391aa8f644fb63921ca0003818
+      internalID: 355644102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_84
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 241
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5e463b956be7f84dbae479cd110ba2a
+      internalID: -284036544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_85
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 243
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e1c7c5893ff8704cb2c94d6b13198d5
+      internalID: -1557021477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_86
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 243
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59b8b0288ce4af64fb2487f7989e7b96
+      internalID: -1668394373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_87
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 244
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d6ab3be3da4d8c45b509908c06ed132
+      internalID: -519238362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_88
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 243
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e07589df3c51b45ab4b8da7f12cced
+      internalID: 1459871435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_89
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 244
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84562ef53fc86d44dbfa991eaa7d0ab6
+      internalID: 974786192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_90
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 241
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b8851b08b845f4789f5b3619233dff
+      internalID: -1208997924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_91
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 194
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cbc540bd2cbfbe45b053f6e5fbd8999
+      internalID: -529971009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_92
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 194
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb59d35aec18f64cbb96654b81b6281
+      internalID: 1442439589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_93
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 95
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8462823598a1e2540acac52eb927bf1a
+      internalID: -1560992206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_94
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 194
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c71b60cbe14bc0a48b5f41301d860ffe
+      internalID: -96008261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_95
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 192
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dfcdddf09d1f1e4a93b80797dbca337
+      internalID: 1943099563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_96
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 194
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd0e3d1a74f78e9418fc15ed18ea7ac6
+      internalID: 1900147236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_97
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 195
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82cca746bb232ea4a89ddc043015189e
+      internalID: -236654086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_98
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 197
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7573fdf180a1754ab55b2cc39609bef
+      internalID: -781071014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_99
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 213
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7f17701afcafe4f8cd8493aa5e0ccc
+      internalID: 1029059875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_100
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 199
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfabaac34a319df4b8f979a731e38494
+      internalID: -1992681001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_101
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 193
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91369d7ad63c22246a0c444eb90c8f8f
+      internalID: 2090473933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_102
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 207
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e55f209ea8ed241be8ac6cecccc02a
+      internalID: 1485688702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_103
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 199
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a434773c5dffb4992346788b56b1c4
+      internalID: 1846566128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_104
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 192
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6498492978bbbae4cbd01697640dc322
+      internalID: -239793293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_105
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 130
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc3792f51dbc35445b2540c2deec839d
+      internalID: 1430578561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_106
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 130
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee3afce90e257f247946b71bd1e1953a
+      internalID: -1513982392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_107
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 130
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a37ddfdb8495bc429e9f992b749834e
+      internalID: 173397740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_108
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a66302aad2ed484982979dae4967798
+      internalID: 898653012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_109
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 129
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55a5b79ab58333d4c8bfc4a61b0fc2d1
+      internalID: 816382087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_110
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 136
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a83b48accf7d2049b9231630b6bde5c
+      internalID: -1018167436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_111
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 134
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7444c4762aa3ac1479d71621a5d68f3e
+      internalID: -913771888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_112
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 136
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba15ba086eedb4468327226b43f7bf8
+      internalID: 99573903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_113
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 132
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 285aab7fae080cb4392cc28e14a95703
+      internalID: 716883206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_114
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 132
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d92b508d7dc4e40993b5ec30571ca2
+      internalID: -1862799451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_115
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 66
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d5994fcfe6b0f4428ef7fb6e54d2667
+      internalID: 228745846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_116
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 67
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d50bd6debeef9574cb007768e9b77d61
+      internalID: -1897780608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_117
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 67
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e83163e94fc2b14c9579e6163c3d0ce
+      internalID: 1616173655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_118
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 115
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 675fe76ff5465ec4cb61ab0636e7d062
+      internalID: 1839883838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_119
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 118
+        width: 12
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005f552f1bcc9f547ae8ff9082ee34c6
+      internalID: 815684922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_120
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 115
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 091a6f5202add194c9af18727bb31bee
+      internalID: -2141898101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_121
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 113
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a920b411c3118a4449eb70e02864499b
+      internalID: -198707432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_122
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 72
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b69fcf5f86e192d418dcbc3126fc2092
+      internalID: -1232206480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_123
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 69
+        width: 60
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 216245eb439bc684794b5f485232414d
+      internalID: 666907448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_124
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 461b11b08cb4a044b93797cce35e4f00
+      internalID: -782504971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_125
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 66
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3480324c368317f498012c278f55ece9
+      internalID: -105010079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_126
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 68
+        width: 59
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c396c959efdc05543a3a88028cbd2ee2
+      internalID: 742344093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_127
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 87
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64b8b4cefc902b340be53b90bda1cff2
+      internalID: 971041538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_128
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 108
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c793517135cb9146a72a36289be727d
+      internalID: 1386325190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_129
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 110
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c9fbd335e612e4bae99d667fc987e0
+      internalID: -104994686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_130
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 111
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee8928d879e95b4486c67c39a49cd6b
+      internalID: 621892536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_131
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 112
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d31396d8a82cc34395d968b2b16d19c
+      internalID: 1748122261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_132
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 87
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e204fc4722d36bd4ca6ee53c8f370f32
+      internalID: 941729104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_133
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 105
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded212706f2c4bd479aae194c1461bf4
+      internalID: -464084216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_134
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 107
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2510c7e34fa15479f4fb02114ef7a2
+      internalID: -502564187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_135
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 105
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b419c6f0a5ea2694facc8f0ef47b969e
+      internalID: -439876503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_136
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 93
+        width: 4
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35dc7aa548d54844198cad0ec56c0c27
+      internalID: -1976334190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_137
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 90
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62da155d575de244b943204c44973c57
+      internalID: -1056565072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_138
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 74
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4878740525c29242bc79674238cbc2d
+      internalID: 364216345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_139
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 78
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 761ed2fa6f0ab9446a13c4f379c4227b
+      internalID: -133851244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_140
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 80
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52cd2af910edd1146876c577c0443297
+      internalID: -483899870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_141
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 82
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbc4badc6b52a649a7ef5c1c442faf6
+      internalID: -1628465602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_142
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 74
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b83471d82134745b9f51ac22c39f41
+      internalID: 1677540421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_143
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 82
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa36f811b262e30429fe7fe953f8ec15
+      internalID: 186348046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_144
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 74
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 940caa4ef0268774c83cfa943648d707
+      internalID: -206275067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_145
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 76
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd7e09a6bd04054f87f68a4169c6305
+      internalID: 140166790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_146
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 73
+        width: 14
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a611c51390a8dda4391ed0893a481b0b
+      internalID: -478702097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_147
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 76
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d66d8502bcee84b8e52b3938ce0ec2
+      internalID: -591795982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_148
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 69
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057b5abb8489f4a46890ae1af4e3bf8e
+      internalID: 2135788969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_149
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 70
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e03b63135289f41943a4488f5fb79c
+      internalID: 990991993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_150
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 69
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5e1c30bc34c2d14fb59d2572bbfe4e4
+      internalID: 1858919006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_151
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 69
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c710e83d9c46714680eea3c53f5cbc8
+      internalID: 1931242385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_152
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 49
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b43534bca5e371b4e88010158c003909
+      internalID: -845539877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_153
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 54
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e9bb2590e48b1447aef52f606610e17
+      internalID: -643053384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_154
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 52
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07d9e796cb5508a48a94e8af46c9a9cc
+      internalID: 90795200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_155
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 55
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f12d1ed3662d5e6459bff4368a750222
+      internalID: 1234262076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_156
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 49
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 779f9baefc727244aa4a50c3aea61204
+      internalID: -497557076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_157
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 45
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d517beace5d26f499a9eff6af8d6185
+      internalID: -213013885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_158
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 49
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a146846509ed2439f99ac33453803c
+      internalID: 1127958715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_159
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 54
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aec3a5f6badeb04e90984f9734d73c3
+      internalID: -1060088403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_160
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 52
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 709f45dd23937ac489afdb469048453e
+      internalID: -472345888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_161
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 55
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d07b61ddb9a493e46a1f7ca72593bccd
+      internalID: -957876242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_162
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 44
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30fe8d35d11c1a84ba5dd8276cc05617
+      internalID: -845307069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_163
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 256
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d432dcc820fab743aaf381a119e7210
+      internalID: 369906694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_164
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be55c530fef57f469246f6c4128905b
+      internalID: -977000639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_165
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 44
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b0deac6130224541b54e0f978340994
+      internalID: 708212726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_166
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d3c2342c5a7e4e46968dd560618a0e0
+      internalID: 750365474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_167
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 49
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396f9afe07ad02b4ca7cf923f13e3649
+      internalID: -1401894636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_168
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 47
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12fbcf4cee65a894580b59eeb76e2a7f
+      internalID: 146690561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_169
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 8
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91268dd45acd5584489ea196bbfdc99b
+      internalID: 656658351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_170
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 42
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3e5e44897e15e445af26d311ee6f320
+      internalID: 1645412035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_171
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 30
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f698bce84ce5f46bb495b35b6028d0
+      internalID: 2094280027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_172
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 36
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5392592d8a94e954589c27d7dfcb0eb1
+      internalID: 963516221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_173
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 22
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0f5b09ad524bd9418b054e6d4aa3faa
+      internalID: 1978729964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_174
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 35
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e083acfb74491a47b746fea5fc030b6
+      internalID: -1528783362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_175
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 36
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fbc4bfaeff3824469a19e97b45e9e56
+      internalID: -1006823339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_176
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 40
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beddbf7a728d5054fa787838b7e69bf9
+      internalID: 1716708256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_177
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 24
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76e52335f2041014587e83bbd7c7dda9
+      internalID: -19541264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_178
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 29
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c5cb2699140b3419a3398e55ffae09
+      internalID: 827676274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_179
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 30
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7c7d520b9d2bad49a52921250bf1e56
+      internalID: -1464242807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_180
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 31
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f96bae2230d07844b3c2f31539edf92
+      internalID: -1290381269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_181
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 41
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2f537e18da5ef048ba55e2b6f27928d
+      internalID: -1790358569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_182
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 29
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48d7cfe814470c04ba78730147d06057
+      internalID: 214602726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_183
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 40
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1969b61fd23732145bfcbf0473a5cecf
+      internalID: -32595338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_184
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 35
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b45a032fbb4ef4daff9de7089e9ef6
+      internalID: -979858814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_185
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 25
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c2d19c6c0cb1a347804989027fb3153
+      internalID: 1411636235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_186
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 40
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ef70fc5cb57064894032756b0d6644
+      internalID: 507120197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_187
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 30
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0051a80529a5a244b29010608a2ebdd
+      internalID: -195823224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_188
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 22
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cebb3f3cb9688244c8b301c557249732
+      internalID: -2137488066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_189
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 33
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1e08fcb594879459d9c76d03044bc7
+      internalID: -1887169736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_190
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 30
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a7a604d6d5002448981d26b3d7c4f05
+      internalID: -930082588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_191
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 18
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ade03afb0cf648e419ef2f64d9a9313d
+      internalID: -1933255710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_192
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 18
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8459890eb8aae48a6e14f8147d2c53
+      internalID: -244238805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_193
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 7
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec60376bea82d84192567e1f9452ad8
+      internalID: 1830464786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_194
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 22
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e85ba05e14a75bd4d8d8ce6b8fdab085
+      internalID: 1255559862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_195
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 15
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 675344f9c90295445b55cc334900b1cd
+      internalID: -1899023081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_196
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 14
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef5d427a98d21d647a564c2d3d655d11
+      internalID: 1419124839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_197
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 21
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553d7d66ff50fa349b13b3a3e6ecc6aa
+      internalID: 1839927245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_198
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 19
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34fb8a5ed301c7b47b707defda35a5bd
+      internalID: 1632625996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_199
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 18
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a980b66dfa093f4ba402d22a3bd1579
+      internalID: 144663229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_200
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 17
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc8b4f68f807a014caaa6fc87b53ffae
+      internalID: -346632885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_201
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 21
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 962b24827670d974e8d9137fee7ada38
+      internalID: -1035684518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_202
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 15
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f184e67e02e6f48b39ec2065ecf1e5
+      internalID: 1716267635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_203
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 14
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28eae003229f79479fb112a0b3fd8d8
+      internalID: -1117135297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_204
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 10
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4806949b803178c419487b00648b0da4
+      internalID: 913731263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_205
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 13
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e80b81583bfb00645aa845f7ea9e0909
+      internalID: -2129908422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_206
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 8
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be449cf9e3cab740a66a5d11726105e
+      internalID: -1307781442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_207
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce65e019484fee64e9dd2ce85c9138e5
+      internalID: -1157323253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_208
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 12
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a7d42663c26a0458fffc0587b5b0e5
+      internalID: -206203760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_209
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 14
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b575fe6b1d53f444c961834872de0b86
+      internalID: -555352635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_210
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 14
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e74d739739fef04f964f1c08f43a67e
+      internalID: 306607093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_211
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9291cc541a497346a978daaaf17ddf4
+      internalID: 1245431260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_212
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 8
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f52aa4262e5094cbaae8d224a27a9e
+      internalID: -1061087399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_213
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 9
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc15ac0fd697e9647a6c515803bb5890
+      internalID: 1977898311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_214
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 3
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 183dc64ac3d72cd4eb61a550c0a00a16
+      internalID: 666186987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_215
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 8
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13e37332bd9f66d4a965aa60362db302
+      internalID: 2078885255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_216
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dca3856a951cf3448055366c9a092e6
+      internalID: -1256430219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_217
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 8
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4cffbb12a378c5489c84966a39de47b
+      internalID: -1799619818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_218
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 4
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c96695f004d0954883478031ca978d4
+      internalID: 1079005568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_219
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1
+        width: 12
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ca3add722d63d4292a13eeb2f78f4f
+      internalID: 301898549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_220
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 4
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02c2818280eb1d9469a518ec660e7eef
+      internalID: 1115782112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 00_Pixel_FX_Texture_221
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 5
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78da394bdad81644ab1ad7f2e85008e4
+      internalID: 1145839994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      00_Pixel_FX_Texture_0: -1545040525
+      00_Pixel_FX_Texture_1: -1030155082
+      00_Pixel_FX_Texture_10: 1672215446
+      00_Pixel_FX_Texture_100: -1992681001
+      00_Pixel_FX_Texture_101: 2090473933
+      00_Pixel_FX_Texture_102: 1485688702
+      00_Pixel_FX_Texture_103: 1846566128
+      00_Pixel_FX_Texture_104: -239793293
+      00_Pixel_FX_Texture_105: 1430578561
+      00_Pixel_FX_Texture_106: -1513982392
+      00_Pixel_FX_Texture_107: 173397740
+      00_Pixel_FX_Texture_108: 898653012
+      00_Pixel_FX_Texture_109: 816382087
+      00_Pixel_FX_Texture_11: 1597146243
+      00_Pixel_FX_Texture_110: -1018167436
+      00_Pixel_FX_Texture_111: -913771888
+      00_Pixel_FX_Texture_112: 99573903
+      00_Pixel_FX_Texture_113: 716883206
+      00_Pixel_FX_Texture_114: -1862799451
+      00_Pixel_FX_Texture_115: 228745846
+      00_Pixel_FX_Texture_116: -1897780608
+      00_Pixel_FX_Texture_117: 1616173655
+      00_Pixel_FX_Texture_118: 1839883838
+      00_Pixel_FX_Texture_119: 815684922
+      00_Pixel_FX_Texture_12: 1319851748
+      00_Pixel_FX_Texture_120: -2141898101
+      00_Pixel_FX_Texture_121: -198707432
+      00_Pixel_FX_Texture_122: -1232206480
+      00_Pixel_FX_Texture_123: 666907448
+      00_Pixel_FX_Texture_124: -782504971
+      00_Pixel_FX_Texture_125: -105010079
+      00_Pixel_FX_Texture_126: 742344093
+      00_Pixel_FX_Texture_127: 971041538
+      00_Pixel_FX_Texture_128: 1386325190
+      00_Pixel_FX_Texture_129: -104994686
+      00_Pixel_FX_Texture_13: 520634653
+      00_Pixel_FX_Texture_130: 621892536
+      00_Pixel_FX_Texture_131: 1748122261
+      00_Pixel_FX_Texture_132: 941729104
+      00_Pixel_FX_Texture_133: -464084216
+      00_Pixel_FX_Texture_134: -502564187
+      00_Pixel_FX_Texture_135: -439876503
+      00_Pixel_FX_Texture_136: -1976334190
+      00_Pixel_FX_Texture_137: -1056565072
+      00_Pixel_FX_Texture_138: 364216345
+      00_Pixel_FX_Texture_139: -133851244
+      00_Pixel_FX_Texture_14: -1091078235
+      00_Pixel_FX_Texture_140: -483899870
+      00_Pixel_FX_Texture_141: -1628465602
+      00_Pixel_FX_Texture_142: 1677540421
+      00_Pixel_FX_Texture_143: 186348046
+      00_Pixel_FX_Texture_144: -206275067
+      00_Pixel_FX_Texture_145: 140166790
+      00_Pixel_FX_Texture_146: -478702097
+      00_Pixel_FX_Texture_147: -591795982
+      00_Pixel_FX_Texture_148: 2135788969
+      00_Pixel_FX_Texture_149: 990991993
+      00_Pixel_FX_Texture_15: 572344633
+      00_Pixel_FX_Texture_150: 1858919006
+      00_Pixel_FX_Texture_151: 1931242385
+      00_Pixel_FX_Texture_152: -845539877
+      00_Pixel_FX_Texture_153: -643053384
+      00_Pixel_FX_Texture_154: 90795200
+      00_Pixel_FX_Texture_155: 1234262076
+      00_Pixel_FX_Texture_156: -497557076
+      00_Pixel_FX_Texture_157: -213013885
+      00_Pixel_FX_Texture_158: 1127958715
+      00_Pixel_FX_Texture_159: -1060088403
+      00_Pixel_FX_Texture_16: -574881571
+      00_Pixel_FX_Texture_160: -472345888
+      00_Pixel_FX_Texture_161: -957876242
+      00_Pixel_FX_Texture_162: -845307069
+      00_Pixel_FX_Texture_163: 369906694
+      00_Pixel_FX_Texture_164: -977000639
+      00_Pixel_FX_Texture_165: 708212726
+      00_Pixel_FX_Texture_166: 750365474
+      00_Pixel_FX_Texture_167: -1401894636
+      00_Pixel_FX_Texture_168: 146690561
+      00_Pixel_FX_Texture_169: 656658351
+      00_Pixel_FX_Texture_17: 1465865578
+      00_Pixel_FX_Texture_170: 1645412035
+      00_Pixel_FX_Texture_171: 2094280027
+      00_Pixel_FX_Texture_172: 963516221
+      00_Pixel_FX_Texture_173: 1978729964
+      00_Pixel_FX_Texture_174: -1528783362
+      00_Pixel_FX_Texture_175: -1006823339
+      00_Pixel_FX_Texture_176: 1716708256
+      00_Pixel_FX_Texture_177: -19541264
+      00_Pixel_FX_Texture_178: 827676274
+      00_Pixel_FX_Texture_179: -1464242807
+      00_Pixel_FX_Texture_18: -1933202146
+      00_Pixel_FX_Texture_180: -1290381269
+      00_Pixel_FX_Texture_181: -1790358569
+      00_Pixel_FX_Texture_182: 214602726
+      00_Pixel_FX_Texture_183: -32595338
+      00_Pixel_FX_Texture_184: -979858814
+      00_Pixel_FX_Texture_185: 1411636235
+      00_Pixel_FX_Texture_186: 507120197
+      00_Pixel_FX_Texture_187: -195823224
+      00_Pixel_FX_Texture_188: -2137488066
+      00_Pixel_FX_Texture_189: -1887169736
+      00_Pixel_FX_Texture_19: 888800873
+      00_Pixel_FX_Texture_190: -930082588
+      00_Pixel_FX_Texture_191: -1933255710
+      00_Pixel_FX_Texture_192: -244238805
+      00_Pixel_FX_Texture_193: 1830464786
+      00_Pixel_FX_Texture_194: 1255559862
+      00_Pixel_FX_Texture_195: -1899023081
+      00_Pixel_FX_Texture_196: 1419124839
+      00_Pixel_FX_Texture_197: 1839927245
+      00_Pixel_FX_Texture_198: 1632625996
+      00_Pixel_FX_Texture_199: 144663229
+      00_Pixel_FX_Texture_2: -493245893
+      00_Pixel_FX_Texture_20: -433325581
+      00_Pixel_FX_Texture_200: -346632885
+      00_Pixel_FX_Texture_201: -1035684518
+      00_Pixel_FX_Texture_202: 1716267635
+      00_Pixel_FX_Texture_203: -1117135297
+      00_Pixel_FX_Texture_204: 913731263
+      00_Pixel_FX_Texture_205: -2129908422
+      00_Pixel_FX_Texture_206: -1307781442
+      00_Pixel_FX_Texture_207: -1157323253
+      00_Pixel_FX_Texture_208: -206203760
+      00_Pixel_FX_Texture_209: -555352635
+      00_Pixel_FX_Texture_21: 1516192516
+      00_Pixel_FX_Texture_210: 306607093
+      00_Pixel_FX_Texture_211: 1245431260
+      00_Pixel_FX_Texture_212: -1061087399
+      00_Pixel_FX_Texture_213: 1977898311
+      00_Pixel_FX_Texture_214: 666186987
+      00_Pixel_FX_Texture_215: 2078885255
+      00_Pixel_FX_Texture_216: -1256430219
+      00_Pixel_FX_Texture_217: -1799619818
+      00_Pixel_FX_Texture_218: 1079005568
+      00_Pixel_FX_Texture_219: 301898549
+      00_Pixel_FX_Texture_22: 784131600
+      00_Pixel_FX_Texture_220: 1115782112
+      00_Pixel_FX_Texture_221: 1145839994
+      00_Pixel_FX_Texture_23: -2129029636
+      00_Pixel_FX_Texture_24: 1474622978
+      00_Pixel_FX_Texture_25: 142987115
+      00_Pixel_FX_Texture_26: 259602938
+      00_Pixel_FX_Texture_27: 1129292804
+      00_Pixel_FX_Texture_28: -858277942
+      00_Pixel_FX_Texture_29: -793465763
+      00_Pixel_FX_Texture_3: -1318284392
+      00_Pixel_FX_Texture_30: -1639049669
+      00_Pixel_FX_Texture_31: -1897339190
+      00_Pixel_FX_Texture_32: -1842061510
+      00_Pixel_FX_Texture_33: 2009333631
+      00_Pixel_FX_Texture_34: -1791905461
+      00_Pixel_FX_Texture_35: 396882492
+      00_Pixel_FX_Texture_36: 438722321
+      00_Pixel_FX_Texture_37: 1397272171
+      00_Pixel_FX_Texture_38: 96456638
+      00_Pixel_FX_Texture_39: -41439635
+      00_Pixel_FX_Texture_4: 1943080192
+      00_Pixel_FX_Texture_40: -885420046
+      00_Pixel_FX_Texture_41: 1027128035
+      00_Pixel_FX_Texture_42: -574862521
+      00_Pixel_FX_Texture_43: 1732124998
+      00_Pixel_FX_Texture_44: -1483258208
+      00_Pixel_FX_Texture_45: 1904151380
+      00_Pixel_FX_Texture_46: -403446666
+      00_Pixel_FX_Texture_47: -1244324215
+      00_Pixel_FX_Texture_48: -894047449
+      00_Pixel_FX_Texture_49: 1707969026
+      00_Pixel_FX_Texture_5: -808730492
+      00_Pixel_FX_Texture_50: -457021318
+      00_Pixel_FX_Texture_51: 600064757
+      00_Pixel_FX_Texture_52: -1698161393
+      00_Pixel_FX_Texture_53: 724047901
+      00_Pixel_FX_Texture_54: 1561971466
+      00_Pixel_FX_Texture_55: 1326730044
+      00_Pixel_FX_Texture_56: -1293739387
+      00_Pixel_FX_Texture_57: 114364767
+      00_Pixel_FX_Texture_58: -1792573418
+      00_Pixel_FX_Texture_59: 729573016
+      00_Pixel_FX_Texture_6: 1539208215
+      00_Pixel_FX_Texture_60: -1509775757
+      00_Pixel_FX_Texture_61: -1709034458
+      00_Pixel_FX_Texture_62: -1411081327
+      00_Pixel_FX_Texture_63: 530339725
+      00_Pixel_FX_Texture_64: -1855487176
+      00_Pixel_FX_Texture_65: 656305546
+      00_Pixel_FX_Texture_66: -490774562
+      00_Pixel_FX_Texture_67: 1984550400
+      00_Pixel_FX_Texture_68: -1306054706
+      00_Pixel_FX_Texture_69: 2065934098
+      00_Pixel_FX_Texture_7: -1176052796
+      00_Pixel_FX_Texture_70: 780009273
+      00_Pixel_FX_Texture_71: -320725348
+      00_Pixel_FX_Texture_72: -505009452
+      00_Pixel_FX_Texture_73: 488967759
+      00_Pixel_FX_Texture_74: 960026836
+      00_Pixel_FX_Texture_75: 1051972703
+      00_Pixel_FX_Texture_76: 453071492
+      00_Pixel_FX_Texture_77: 487706150
+      00_Pixel_FX_Texture_78: -417028581
+      00_Pixel_FX_Texture_79: -1475387948
+      00_Pixel_FX_Texture_8: -1452783368
+      00_Pixel_FX_Texture_80: -1572657628
+      00_Pixel_FX_Texture_81: -81901222
+      00_Pixel_FX_Texture_82: 164174042
+      00_Pixel_FX_Texture_83: 355644102
+      00_Pixel_FX_Texture_84: -284036544
+      00_Pixel_FX_Texture_85: -1557021477
+      00_Pixel_FX_Texture_86: -1668394373
+      00_Pixel_FX_Texture_87: -519238362
+      00_Pixel_FX_Texture_88: 1459871435
+      00_Pixel_FX_Texture_89: 974786192
+      00_Pixel_FX_Texture_9: -1495654469
+      00_Pixel_FX_Texture_90: -1208997924
+      00_Pixel_FX_Texture_91: -529971009
+      00_Pixel_FX_Texture_92: 1442439589
+      00_Pixel_FX_Texture_93: -1560992206
+      00_Pixel_FX_Texture_94: -96008261
+      00_Pixel_FX_Texture_95: 1943099563
+      00_Pixel_FX_Texture_96: 1900147236
+      00_Pixel_FX_Texture_97: -236654086
+      00_Pixel_FX_Texture_98: -781071014
+      00_Pixel_FX_Texture_99: 1029059875
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
