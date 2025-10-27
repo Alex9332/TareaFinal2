@@ -8,6 +8,9 @@ public class MenuManager : MonoBehaviour
 {
     public GameObject game;
     public GameObject menuPanel;
+    public BoardManager boardManagerPlayer;
+    public BoardManager boardManagerEnemy;
+    public GameManager gameManager;
     public Sprite[] characterSpritesArray;
     public GameObject playerCharacter;
     public GameObject enemyCharacter;
@@ -19,6 +22,10 @@ public class MenuManager : MonoBehaviour
     public TextMeshProUGUI enemyNameText;
     public TMP_InputField nombreTMPInputPlayer;
     public TMP_InputField nombreTMPInputEnemy;
+    public Image hearth1;
+    public Image hearth2;
+    public Image hearth3;
+    public int lifesSelected = 3;
     // Start is called before the first frame update
     void Start()
     {
@@ -39,6 +46,11 @@ public class MenuManager : MonoBehaviour
         enemyCharacter.GetComponent<SpriteRenderer>().sprite = characterSpritesArray[indexSpritesEnemy];
         playerNameText.text = nombreTMPInputPlayer.text;
         enemyNameText.text = nombreTMPInputEnemy.text;
+        boardManagerPlayer.lifes = lifesSelected;
+        boardManagerEnemy.lifes = lifesSelected;
+        gameManager.lifesSelected = lifesSelected;
+        gameManager.UpdateLifesImages();
+
     }
 
     public void moveToLeftEnemyImage()
@@ -82,5 +94,27 @@ public class MenuManager : MonoBehaviour
     {
         enemyImage.sprite = characterSpritesArray[indexSpritesEnemy];
         playerImage.sprite = characterSpritesArray[indexSpritesPlayer];
+    }
+
+    public void selectLifes1()
+    {
+        hearth1.enabled = true;
+        hearth2.enabled = false;
+        hearth3.enabled = false;
+        lifesSelected = 1;
+    }
+    public void selectLifes2()
+    {
+        hearth1.enabled = true;
+        hearth2.enabled = true;
+        hearth3.enabled = false;
+        lifesSelected = 2;
+    }
+    public void selectLifes3()
+    {
+        hearth1.enabled = true;
+        hearth2.enabled = true;
+        hearth3.enabled = true;
+        lifesSelected = 3;
     }
 }

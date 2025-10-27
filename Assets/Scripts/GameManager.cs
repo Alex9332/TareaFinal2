@@ -31,6 +31,15 @@ public class GameManager : MonoBehaviour
     public bool playerWin = false;
     public TextMeshProUGUI playerName;
     public TextMeshProUGUI enemyName;
+    
+    public GameObject hearth1P;
+    public GameObject hearth2P;
+    public GameObject hearth3P;
+
+    public GameObject hearth1E;
+    public GameObject hearth2E;
+    public GameObject hearth3E;
+    public int lifesSelected = 3;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -45,6 +54,7 @@ public class GameManager : MonoBehaviour
         originalPos = previewDiceObject.transform.localPosition;
         otherPos = new Vector3(-439.910004f, -264.470001f, 0f);
         RollDice();
+        
     }
 
     public void RollDice()
@@ -115,7 +125,7 @@ public class GameManager : MonoBehaviour
                 gameOverManager.SetupGameOverScreen(playerWin, playerCharacter.GetComponent<SpriteRenderer>().sprite, enemyCharacter.GetComponent<SpriteRenderer>().sprite, playerName.text, enemyName.text);
                 boardManagerEnemy.cleanBoard();
                 boardManagerPlayer.cleanBoard();
-                stopGame();
+                Invoke("stopGame", 1f);
             }
             else if (boardManagerPlayer.lifes == 0)
             {
@@ -124,7 +134,7 @@ public class GameManager : MonoBehaviour
                 gameOverManager.SetupGameOverScreen(playerWin, playerCharacter.GetComponent<SpriteRenderer>().sprite, enemyCharacter.GetComponent<SpriteRenderer>().sprite, playerName.text, enemyName.text);
                 boardManagerEnemy.cleanBoard();
                 boardManagerPlayer.cleanBoard();
-                stopGame();
+                Invoke("stopGame", 1f);
             }
             
             
@@ -157,6 +167,10 @@ public class GameManager : MonoBehaviour
             boardManagerPlayer.lifes--;
             Debug.Log("Vida jugador: " + boardManagerPlayer.lifes);
         }
+        turnPlayer = true;
+        previewDiceObject.transform.localPosition = originalPos;
+        inOriginalPos = true;
+
 
     }
 
@@ -187,9 +201,37 @@ public class GameManager : MonoBehaviour
             yield return new WaitForSeconds(0.1f);
         }
     }
-    
 
-
+    public void UpdateLifesImages()
+    {
+      if(lifesSelected == 3)
+      {
+        hearth1P.SetActive(true);
+        hearth2P.SetActive(true);
+        hearth3P.SetActive(true);
+        hearth1E.SetActive(true);
+        hearth2E.SetActive(true);
+        hearth3E.SetActive(true);
+      }
+      else if(lifesSelected == 2)
+      {
+        hearth1P.SetActive(true);
+        hearth2P.SetActive(true);
+        hearth3P.SetActive(false);
+        hearth1E.SetActive(true);
+        hearth2E.SetActive(true);
+        hearth3E.SetActive(false);
+      }
+      else if(lifesSelected == 1)
+      {
+        hearth1P.SetActive(true);
+        hearth2P.SetActive(false);
+        hearth3P.SetActive(false);
+        hearth1E.SetActive(true);
+        hearth2E.SetActive(false);
+        hearth3E.SetActive(false);
+      }
+    }
     
     
 }

@@ -14,7 +14,7 @@ public class BoardManager : MonoBehaviour
     public int pointsSecondColumn;
     public int pointsThirdColumn;
     public int totalPoints;
-    public int lifes = 1;
+    public int lifes = 3;
 
     public BoardManager enemyBoardManager;
     public bool turnPlayer;
