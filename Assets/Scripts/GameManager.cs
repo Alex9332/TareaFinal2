@@ -40,6 +40,8 @@ public class GameManager : MonoBehaviour
     public GameObject hearth2E;
     public GameObject hearth3E;
     public int lifesSelected = 3;
+    public AudioManager audioManager;
+    public int rollsCount = 0;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -60,6 +62,13 @@ public class GameManager : MonoBehaviour
     public void RollDice()
     {
         StartCoroutine(diceAnimation());
+        
+        if(rollsCount > 0)
+        {
+            audioManager.PlayRollSound();
+        }
+        
+        
         if(inOriginalPos)
         {
             previewDiceObject.transform.localPosition = otherPos;
@@ -75,7 +84,7 @@ public class GameManager : MonoBehaviour
 
         // Actualizamos la cara del dado preview
         previewDiceSprite.sprite = diceSpritesArray[diceValue - 1];
-
+        rollsCount++;
     }
 
     public GameObject PutDiceInBoardPrefab(Transform cellTransform)
