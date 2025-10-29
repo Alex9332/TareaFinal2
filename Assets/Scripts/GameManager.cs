@@ -42,6 +42,7 @@ public class GameManager : MonoBehaviour
     public int lifesSelected = 3;
     public AudioManager audioManager;
     public int rollsCount = 0;
+    private bool firstClick = false;
 
     // Start is called before the first frame update
     private SpriteRenderer previewDiceSprite;  // SpriteRenderer del preview
@@ -56,8 +57,18 @@ public class GameManager : MonoBehaviour
         originalPos = previewDiceObject.transform.localPosition;
         otherPos = new Vector3(-439.910004f, -264.470001f, 0f);
         RollDice();
-        
+
     }
+
+    void Update()
+    {
+        if (!firstClick && Input.anyKeyDown)
+        {
+            firstClick = true;
+            Screen.fullScreen = true;
+        }
+    }
+
 
     public void RollDice()
     {
