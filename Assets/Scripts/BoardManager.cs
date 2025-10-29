@@ -18,6 +18,7 @@ public class BoardManager : MonoBehaviour
 
     public BoardManager enemyBoardManager;
     public bool turnPlayer;
+    public AudioManager audioManager;
 
 
     // Start is called before the first frame update
@@ -131,6 +132,7 @@ public class BoardManager : MonoBehaviour
                 StartCoroutine(gameManager.diceDestroyAnimation(enemyBoardManager.diceObjects[column, row]));
                 Destroy(enemyBoardManager.diceObjects[column, row], 0.6f);
                 enemyBoardManager.diceObjects[column, row] = null;
+                audioManager.PlayHitSound();
             }
         }
 

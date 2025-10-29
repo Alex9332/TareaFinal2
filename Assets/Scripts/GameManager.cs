@@ -166,6 +166,7 @@ public class GameManager : MonoBehaviour
     public void restLife()
     {
         mainCamera.StartCoroutine(mainCamera.Shake());
+        audioManager.PlayRestLifeSound();
         if (boardManagerPlayer.totalPoints > boardManagerEnemy.totalPoints)
         {
             boardManagerEnemy.lifes--;

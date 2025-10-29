@@ -7,6 +7,8 @@ public class AudioManager : MonoBehaviour
 
     public AudioSource audioRoll;
     public AudioSource audioMusic;
+    public AudioSource audioHit;
+    public AudioSource audioRestLife;
     // Start is called before the first frame update
     void Start()
     {
@@ -18,9 +20,19 @@ public class AudioManager : MonoBehaviour
     {
 
     }
-    
+
     public void PlayRollSound()
     {
         audioRoll.Play();
+    }
+
+    public void PlayHitSound()
+    {
+        audioHit.Play();
+    }
+    
+    public void PlayRestLifeSound()
+    {
+        audioRestLife.Play();
     }
 }
